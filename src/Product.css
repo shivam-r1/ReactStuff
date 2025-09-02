@@ -1,0 +1,19 @@
+.Product {
+  position: relative;          /* important for absolute price bar */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 220px;                /* fixed width */
+  height: 260px;               /* equal height for all cards */
+  border: 1px solid #fff;
+  border-radius: 14px;
+  background: #111;
+  margin: 10px;
+  overflow: hidden;            /* keeps price bar inside */
+}
+
+.Product .content {
+  padding: 16px;
+  text-align: center;
+  flex-grow: 1;
+}
